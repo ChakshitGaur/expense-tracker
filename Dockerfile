@@ -1,6 +1,6 @@
 # Production image: gunicorn serves the app, WhiteNoise serves static files,
 # and the SQLite database lives on the /app/data volume.
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
