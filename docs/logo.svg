@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Expense Tracker logo">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a34a"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>
+  <rect width="256" height="256" rx="58" fill="url(#g)"/>
+  <rect x="48" y="130" width="34" height="70" rx="8" fill="#ffffff" opacity=".7"/>
+  <rect x="94" y="102" width="34" height="98" rx="8" fill="#ffffff" opacity=".85"/>
+  <rect x="140" y="74" width="34" height="126" rx="8" fill="#ffffff"/>
+  <circle cx="190" cy="76" r="34" fill="#fde68a"/><circle cx="190" cy="76" r="25" fill="none" stroke="#b45309" stroke-width="5"/>
+  <path d="M196 64c-3-4-14-4-14 4 0 10 16 4 16 14 0 8-12 8-17 3M190 58v6M190 94v6" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+</svg>

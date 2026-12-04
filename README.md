@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.svg" width="110" alt="Expense Tracker logo"></p>
+
 # Expense Tracker
 
 [![Tests](https://github.com/ChakshitGaur/expense-tracker/actions/workflows/tests.yml/badge.svg)](https://github.com/ChakshitGaur/expense-tracker/actions/workflows/tests.yml)
